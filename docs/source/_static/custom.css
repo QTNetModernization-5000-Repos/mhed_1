@@ -1,0 +1,15 @@
+/**
+ * SPDX-FileCopyrightText: 2011-2025 EasyCoding Team
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+*/
+
+div.sphinxsidebar #searchbox input[type="submit"]
+{
+    width: 29%;
+}
+
+div.sphinxsidebar #searchbox input[type="text"]
+{
+    width: 71%;
+}

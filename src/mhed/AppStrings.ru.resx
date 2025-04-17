@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AHE_HostsLoadParseError" xml:space="preserve">
+    <value>Во время открытия файла {0} произошла ошибка. Он мог быть загружен некорректно!</value>
+  </data>
+  <data name="AHE_HostsLocation" xml:space="preserve">
+    <value>Активный файл Hosts расположен в {0}. Показать его в файловом менеджере?</value>
+  </data>
+  <data name="AHE_HostsNotFound" xml:space="preserve">
+    <value>Файл Hosts по пути {0} не найден!</value>
+  </data>
+  <data name="AHE_RestoreDefaultsQuestion" xml:space="preserve">
+    <value>Восстановить стандартные значения файла Hosts?</value>
+  </data>
+  <data name="AHE_Saved" xml:space="preserve">
+    <value>Изменения в файле hosts были успешно сохранены!</value>
+  </data>
+  <data name="AHE_SaveError" xml:space="preserve">
+    <value>Внимание! Произошла ошибка во время записи в файл {0}. Возможно, у вас недостаточно для этого прав, либо кто-то блокирует попытку записи.</value>
+  </data>
+  <data name="AHE_NoAdminRights" xml:space="preserve">
+    <value>Для выполнения этого действия необходимы права локального администратора!</value>
+  </data>
+  <data name="AHE_AlreadyRunning" xml:space="preserve">
+    <value>Программа уже запущена! Запуск дополнительных копий не допускается.</value>
+  </data>
+  <data name="AHE_IncorrectIPAddress" xml:space="preserve">
+    <value>Введён недействительный IP-адрес!</value>
+  </data>
+  <data name="AHE_ClipboardCopyError" xml:space="preserve">
+    <value>Произошла ошибка при попытке скопироать содержимое выбранной ячейки в буфер обмена!</value>
+  </data>
+  <data name="AHE_ClipboardCutError" xml:space="preserve">
+    <value>Произошла ошибка при попытке вырезать содержимое выбранной ячейки в буфер обмена!</value>
+  </data>
+  <data name="AHE_ClipboardPasteError" xml:space="preserve">
+    <value>Произошла ошибка при попытке вставить содержимое буфера обмена в выбранную ячейку!</value>
+  </data>
+  <data name="AHE_DeleteRowError" xml:space="preserve">
+    <value>Произошла ошибка при попытке удаления выбранных строк!</value>
+  </data>
+  <data name="AHE_OpenInNotepadError" xml:space="preserve">
+    <value>Произошла ошибка при попытке загрузки файла в выбранном текстовом редакторе!</value>
+  </data>
+  <data name="AHE_OpenShellError" xml:space="preserve">
+    <value>Произошла ошибка при попытке показать файл в оболочке по умолчанию!</value>
+  </data>
+  <data name="AHE_ExitConfirmation" xml:space="preserve">
+    <value>Выйти из {0} без сохранения изменений?</value>
+  </data>
+  <data name="AHE_LibraryVersionMissmatch" xml:space="preserve">
+    <value>Обнаружено несоответствие между версиями приложения и основной библиотеки функций! Сообщите об этом разработчикам, либо переустановите программу.</value>
+  </data>
+  <data name="MO_OptionsSaved" xml:space="preserve">
+    <value>Настройки были успешно сохранены!</value>
+  </data>
+  <data name="AHE_UrlOpenError" xml:space="preserve">
+    <value>Произошла ошибка при попытке открыть адрес в браузере по умолчанию!</value>
+  </data>
+  <data name="AHE_LangPrefix" xml:space="preserve">
+    <value>ru</value>
+  </data>
+  <data name="AHE_ShowHelpError" xml:space="preserve">
+    <value>Произошла ошибка при запуске средства просмотра оффлайновой справочной системы с запрошенной страницей!</value>
+  </data>
+  <data name="AHE_ChmFileNotFound" xml:space="preserve">
+    <value>Файл оффлайновой справочной системы не установлен, либо не поддерживается для данной языковой версии!</value>
+  </data>
+  <data name="AHE_IncorrectHostname" xml:space="preserve">
+    <value>Введено недействительное имя хоста!</value>
+  </data>
+  <data name="AHE_RestartAsAdminError" xml:space="preserve">
+    <value>Не удалось повысить права приложения до администратора!</value>
+  </data>
+  <data name="AHE_RestartAsAdminNotImplemented" xml:space="preserve">
+    <value>Автоматический перезапуск приложения с правами администратора в настоящее время не поддерживается на данной платформе!</value>
+  </data>
+  <data name="AHE_RestartAsAdminQuestion" xml:space="preserve">
+    <value>Перезапустить приложение с правами администратора?</value>
+  </data>
+  <data name="AHE_RestartAsAdminRunning" xml:space="preserve">
+    <value>Приложение уже запущено с правами администратора!</value>
+  </data>
+  <data name="AHE_AppStatusRO" xml:space="preserve">
+    <value>R/O</value>
+  </data>
+  <data name="AHE_ImportSettingsError" xml:space="preserve">
+    <value>Произошла ошибка во время импортирования настроек из предыдущей версии программы! Параметры будут сброшены на стандартные значения.</value>
+  </data>
+  <data name="AHE_LogFileNotFound" xml:space="preserve">
+    <value>Файл журнала работы программы пуст, либо не существует!</value>
+  </data>
+  <data name="AHE_ShowLogFileError" xml:space="preserve">
+    <value>Не удалось отобразить отладочный журнал программы!</value>
+  </data>
+  <data name="UP_UpdateAvailable" xml:space="preserve">
+    <value>Доступно обновление программы. Новая версия: {0}.</value>
+  </data>
+  <data name="UP_UpdateCheckFailure" xml:space="preserve">
+    <value>Произошла ошибка во время проверки обновлений программы.</value>
+  </data>
+  <data name="UP_DownloadFailure" xml:space="preserve">
+    <value>Произошла ошибка при загрузке модуля установки новой версии с сервера! Программа не была обновлена.</value>
+  </data>
+  <data name="UP_HashMissmatch" xml:space="preserve">
+    <value>Контрольная сумма загруженного инсталлятора отличается от эталонной! Возможно он был повреждён при передаче. Попробуйте повторить попытку позднее.</value>
+  </data>
+  <data name="UP_LatestInstalled" xml:space="preserve">
+    <value>Обновление не требуется, т.к. у вас установлена последняя версия программы!</value>
+  </data>
+  <data name="UP_UpdateNotAvailable" xml:space="preserve">
+    <value>Нет новых обновлений программы. Установлена новейшая версия.</value>
+  </data>
+  <data name="UP_OtherPlatform" xml:space="preserve">
+    <value>Доступна новая версия {0} программы, однако автоматические обновления на данной платформе не поддерживаются. Показать список изменений и ссылки для скачивания в веб-браузере?</value>
+  </data>
+  <data name="UP_DownloadSuccessful" xml:space="preserve">
+    <value>Новая версия была успешно получена с сервера. Сейчас будет произведена её установка!</value>
+  </data>
+  <data name="UP_WorkInProgress" xml:space="preserve">
+    <value>Пожалуйста, дождитесь завершения проверки обновлений!</value>
+  </data>
+  <data name="AHE_NewVersionAvailable" xml:space="preserve">
+    <value>Внимание! Доступно обновление программы {0}. Рекомендуем вам обновиться как можно скорее через меню Справка - Проверить наличие обновлений, либо вручную.</value>
+  </data>
+  <data name="AHE_ClipboardNonIPAddress" xml:space="preserve">
+    <value>В буфере обмена не содержится действительный IP-адрес!</value>
+  </data>
+  <data name="AHE_ClipboardNonHostname" xml:space="preserve">
+    <value>В буфере обмена не содержится действительное имя хоста!</value>
+  </data>
+  <data name="AHE_Exported" xml:space="preserve">
+    <value>Содержимое файла Hosts было успешно экспортировано!</value>
+  </data>
+  <data name="AHE_ExportError" xml:space="preserve">
+    <value>Внимание! Произошла ошибка при попытке экспорта в файл. Возможно, у вас недостаточно для этого прав, либо кто-то блокирует попытку записи.</value>
+  </data>
+  <data name="AHE_Imported" xml:space="preserve">
+    <value>Содержимое было успешно импортировано и добавлено в таблицу!</value>
+  </data>
+  <data name="AHE_ImportFileNotFound" xml:space="preserve">
+    <value>Выбранный файл для импорта не найден!</value>
+  </data>
+  <data name="AHE_ImportError" xml:space="preserve">
+    <value>Произошла ошибка во время импорта выбранного файла!</value>
+  </data>
+  <data name="AHE_ClipboardNonComment" xml:space="preserve">
+    <value>В буфере обмена не содержится действительный комментарий!</value>
+  </data>
+  <data name="AHE_ClipboardFormatError" xml:space="preserve">
+    <value>Не удалось вставить строки из буфера обмена из-за неправильного формата!</value>
+  </data>
+  <data name="AHE_IncorrectComment" xml:space="preserve">
+    <value>Введён недействительный комментарий!</value>
+  </data>
+  <data name="AF_Version" xml:space="preserve">
+    <value>Версия: {0}</value>
+  </data>
+  <data name="UP_StartUpdateInstallerFailure" xml:space="preserve">
+    <value>Произошла ошибка при попытке запуска модуля установки новой версии! Программа не была обновлена.</value>
+  </data>
+  <data name="UP_InstallUpdateError" xml:space="preserve">
+    <value>Произошла ошибка во время загрузки и установки обновления программы!</value>
+  </data>
+  <data name="UP_RetryUpdateCheck" xml:space="preserve">
+    <value>Повтор проверки обновлений. Пожалуйста, подождите...</value>
+  </data>
+  <data name="UP_RetryUpdateCheckQuestion" xml:space="preserve">
+    <value>Повторить попытку проверки обновлений?</value>
+  </data>
+</root>

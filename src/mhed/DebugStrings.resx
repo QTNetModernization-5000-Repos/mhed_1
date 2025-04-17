@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDbgExBgaChk" xml:space="preserve">
+    <value>Exception while checking for updates during the application startup.</value>
+  </data>
+  <data name="AppDbgExCheckForUpdates" xml:space="preserve">
+    <value>Exception while trying to check for application updates.</value>
+  </data>
+  <data name="AppDbgExCheckForUpdatesPrimary" xml:space="preserve">
+    <value>Failed to check for updates using the primary server.</value>
+  </data>
+  <data name="AppDbgExClipboardCopy" xml:space="preserve">
+    <value>Exception while trying to copy cell's contents to the clipboard.</value>
+  </data>
+  <data name="AppDbgExClipboardCut" xml:space="preserve">
+    <value>Exception while trying to cut cell's contents to the clipboard.</value>
+  </data>
+  <data name="AppDbgExClipboardPaste" xml:space="preserve">
+    <value>Exception while trying to paste the clipboard's contents to the selected cell.</value>
+  </data>
+  <data name="AppDbgExClnOldUpdates" xml:space="preserve">
+    <value>Exception while trying to find and remove old application updates.</value>
+  </data>
+  <data name="AppDbgExDeleteRow" xml:space="preserve">
+    <value>Exception while trying to delete selected row.</value>
+  </data>
+  <data name="AppDbgExDnProgressChanged" xml:space="preserve">
+    <value>Exception while trying to report the progress of a file download to the form.</value>
+  </data>
+  <data name="AppDbgExDnTaskError" xml:space="preserve">
+    <value>Exception while downloading the "{0}" file from the remote server to the local file "{1}".</value>
+  </data>
+  <data name="AppDbgExDnTaskStart" xml:space="preserve">
+    <value>Exception while trying to start downloading the "{0}" file from the remote server to the local file "{1}".</value>
+  </data>
+  <data name="AppDbgExDnVerifyResult" xml:space="preserve">
+    <value>Exception while trying to verify the downloaded file "{0}".</value>
+  </data>
+  <data name="AppDbgExExportTask" xml:space="preserve">
+    <value>Exception while trying to export to file.</value>
+  </data>
+  <data name="AppDbgExHelpShow" xml:space="preserve">
+    <value>Failed to start the offline help viewer with the required CHM file.</value>
+  </data>
+  <data name="AppDbgExHostsLoadParse" xml:space="preserve">
+    <value>Exception while loading and parsing the Hosts file.</value>
+  </data>
+  <data name="AppDbgExImportTask" xml:space="preserve">
+    <value>Exception while trying to parse imported file.</value>
+  </data>
+  <data name="AppDbgExModelView" xml:space="preserve">
+    <value>An exception occured while trying to render data from the attached object.</value>
+  </data>
+  <data name="AppDbgExOpenNotepad" xml:space="preserve">
+    <value>Exception while trying to load "{0}" file into the selected text editor.</value>
+  </data>
+  <data name="AppDbgExOpenShell" xml:space="preserve">
+    <value>Exception while trying to show "{0}" file in default file manager.</value>
+  </data>
+  <data name="AppDbgExOpenUrl" xml:space="preserve">
+    <value>Exception while trying to load URL into default web browser.</value>
+  </data>
+  <data name="AppDbgExSaveTask" xml:space="preserve">
+    <value>Exception while trying to save Hosts file.</value>
+  </data>
+  <data name="AppDbgExSetFormLocation" xml:space="preserve">
+    <value>Exception while trying to change location of the required form.</value>
+  </data>
+  <data name="AppDbgExSetFormSize" xml:space="preserve">
+    <value>Exception while trying to resize the required form.</value>
+  </data>
+  <data name="AppDbgExSetFormState" xml:space="preserve">
+    <value>Exception while trying to restore the state of the required form.</value>
+  </data>
+  <data name="AppDbgExSettingsLoad" xml:space="preserve">
+    <value>Failed to import settings from the previous version.</value>
+  </data>
+  <data name="AppDbgExShowLogFile" xml:space="preserve">
+    <value>Exception while trying to show debug log file.</value>
+  </data>
+  <data name="AppDbgExUpCheckForUpdates" xml:space="preserve">
+    <value>Exception while checking for updates by the Updates center.</value>
+  </data>
+  <data name="AppDbgExUpDeleteFile" xml:space="preserve">
+    <value>Exception when trying to delete the downloaded file with an incorrect hash.</value>
+  </data>
+  <data name="AppDbgExUpInstallUpdate" xml:space="preserve">
+    <value>Exception while trying to download and install the application update.</value>
+  </data>
+  <data name="AppDbgExUpStartUpdateInstaller" xml:space="preserve">
+    <value>Exception while trying to run the installer of the new version.</value>
+  </data>
+  <data name="AppDbgHostsFileDoesNotExists" xml:space="preserve">
+    <value>Hosts file does not exists.</value>
+  </data>
+  <data name="AppDbgImportFileDoesNotExists" xml:space="preserve">
+    <value>The import file does not exists.</value>
+  </data>
+  <data name="AppDbgIncorrectFormLocation" xml:space="preserve">
+    <value>Invalid form location coordinates were received: [{0}, {1}]. The form will be moved to the center of the screen.</value>
+  </data>
+  <data name="AppDbgIncorrectFormSize" xml:space="preserve">
+    <value>Invalid form size was received: [{0}, {1}]. The form will size will not be changed.</value>
+  </data>
+  <data name="AppDbgModelViewColumnIndexOutOfRange" xml:space="preserve">
+    <value>Invalid column index detected. Unable to perform the requested action!</value>
+  </data>
+  <data name="AppDbgRestartAsAdminError" xml:space="preserve">
+    <value>Exception while trying to restart application with admin user rights.</value>
+  </data>
+  <data name="AppDbgRestartAsAdminNotImplemented" xml:space="preserve">
+    <value>Trying to restart an application on unsupported platform.</value>
+  </data>
+  <data name="AppDbgUpDownloadFailure" xml:space="preserve">
+    <value>Failed to download the the application update from the remote server.</value>
+  </data>
+  <data name="AppDbgUpHashMissmatch" xml:space="preserve">
+    <value>Failed to install the application update. The downloaded file has an incorrect hash and will be deleted.</value>
+  </data>
+</root>

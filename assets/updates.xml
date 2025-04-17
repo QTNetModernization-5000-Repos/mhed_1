@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2011-2025 EasyCoding Team
+
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<Updates>
+    <Application>
+        <Version>1.6.2.0</Version>
+        <URL>https://github.com/xvitaly/mhed/releases/download/v1.6.2/mhed_162_setup.exe</URL>
+        <Info>https://github.com/xvitaly/mhed/releases/tag/v1.6.2</Info>
+        <Hash2>55ed0f67e391473b83135b30286f2852f7df8c21e8b0ea5816ce54ca5c7f44eab32e6c5de2e0efadffd17e9e36073b61c3ced0e7655c37a6c7251fcfd28a04e1</Hash2>
+    </Application>
+</Updates>

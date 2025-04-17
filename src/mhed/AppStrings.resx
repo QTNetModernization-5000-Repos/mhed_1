@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AHE_HostsLoadParseError" xml:space="preserve">
+    <value>Warning! A parsing error was encountered. The file {0} was probably loaded with errors.</value>
+  </data>
+  <data name="AHE_HostsLocation" xml:space="preserve">
+    <value>The active Hosts file is located in {0}. Show it in file manager?</value>
+  </data>
+  <data name="AHE_HostsNotFound" xml:space="preserve">
+    <value>The Hosts file {0} couldn't be found!</value>
+  </data>
+  <data name="AHE_RestoreDefaultsQuestion" xml:space="preserve">
+    <value>Restore default Hosts file?</value>
+  </data>
+  <data name="AHE_Saved" xml:space="preserve">
+    <value>Hosts file saved successfully!</value>
+  </data>
+  <data name="AHE_SaveError" xml:space="preserve">
+    <value>Warning! An error occurred while writing to file {0}. Maybe you don't have enough rights to do this, or someone is blocking write attempts.</value>
+  </data>
+  <data name="AHE_NoAdminRights" xml:space="preserve">
+    <value>Administrator rights are required to perform the requested action!</value>
+  </data>
+  <data name="AHE_AlreadyRunning" xml:space="preserve">
+    <value>The program is already running. Starting the second copy is not allowed.</value>
+  </data>
+  <data name="AHE_IncorrectIPAddress" xml:space="preserve">
+    <value>Incorrect IP-address entered!</value>
+  </data>
+  <data name="AHE_ClipboardCopyError" xml:space="preserve">
+    <value>Failed to copy selected data to the clipboard!</value>
+  </data>
+  <data name="AHE_ClipboardCutError" xml:space="preserve">
+    <value>Failed to cut selected data to the clipboard!</value>
+  </data>
+  <data name="AHE_ClipboardPasteError" xml:space="preserve">
+    <value>Failed to paste data from the clipboard!</value>
+  </data>
+  <data name="AHE_DeleteRowError" xml:space="preserve">
+    <value>Failed to delete the selected rows!</value>
+  </data>
+  <data name="AHE_OpenInNotepadError" xml:space="preserve">
+    <value>Failed to load Hosts file into the selected text editor!</value>
+  </data>
+  <data name="AHE_UrlOpenError" xml:space="preserve">
+    <value>Failed to load URL in default web browser!</value>
+  </data>
+  <data name="AHE_OpenShellError" xml:space="preserve">
+    <value>Failed to show Hosts file in default file manager!</value>
+  </data>
+  <data name="AHE_ExitConfirmation" xml:space="preserve">
+    <value>Exit {0} without saving changes?</value>
+  </data>
+  <data name="AHE_LibraryVersionMissmatch" xml:space="preserve">
+    <value>The core library version does not match the application's version. Please reinstall or report this issue to developers.</value>
+  </data>
+  <data name="MO_OptionsSaved" xml:space="preserve">
+    <value>The options have been saved successfully!</value>
+  </data>
+  <data name="AHE_LangPrefix" xml:space="preserve">
+    <value>en</value>
+  </data>
+  <data name="AHE_ChmFileNotFound" xml:space="preserve">
+    <value>The offline help system file is not installed, or is not supported by the selected program language!</value>
+  </data>
+  <data name="AHE_ShowHelpError" xml:space="preserve">
+    <value>Failed to start the offline help viewer with the required documentation page!</value>
+  </data>
+  <data name="AHE_IncorrectHostname" xml:space="preserve">
+    <value>Incorrect hostname entered!</value>
+  </data>
+  <data name="AHE_RestartAsAdminError" xml:space="preserve">
+    <value>Failed to restart the application with administrator rights!</value>
+  </data>
+  <data name="AHE_RestartAsAdminNotImplemented" xml:space="preserve">
+    <value>Restarting the application hasn't yet been implemented on current platform!</value>
+  </data>
+  <data name="AHE_RestartAsAdminQuestion" xml:space="preserve">
+    <value>Restart this application as an administrator?</value>
+  </data>
+  <data name="AHE_RestartAsAdminRunning" xml:space="preserve">
+    <value>This application is already running with administrator rights!</value>
+  </data>
+  <data name="AHE_AppStatusRO" xml:space="preserve">
+    <value>R/O</value>
+  </data>
+  <data name="AHE_ImportSettingsError" xml:space="preserve">
+    <value>Failed to import settings from a previous version of the application! All settings will be reset to their default values.</value>
+  </data>
+  <data name="AHE_LogFileNotFound" xml:space="preserve">
+    <value>The log file is empty or doesn't exist!</value>
+  </data>
+  <data name="AHE_ShowLogFileError" xml:space="preserve">
+    <value>Failed to show debug log file!</value>
+  </data>
+  <data name="UP_UpdateAvailable" xml:space="preserve">
+    <value>The application update is available. New version: {0}.</value>
+  </data>
+  <data name="UP_UpdateCheckFailure" xml:space="preserve">
+    <value>Update check failed. Please try again later.</value>
+  </data>
+  <data name="UP_DownloadFailure" xml:space="preserve">
+    <value>An error occurred while downloading the installer of the new version from the remote server! The application has not been updated.</value>
+  </data>
+  <data name="UP_HashMissmatch" xml:space="preserve">
+    <value>The downloaded installer has an incorrect hash! It may have been corrupted during transfer. Please try again later.</value>
+  </data>
+  <data name="UP_LatestInstalled" xml:space="preserve">
+    <value>The update is not required as you already have the latest version of the application installed!</value>
+  </data>
+  <data name="UP_UpdateNotAvailable" xml:space="preserve">
+    <value>No new updates available. The application is up to date.</value>
+  </data>
+  <data name="UP_OtherPlatform" xml:space="preserve">
+    <value>A new version {0} is available, but automatic updates are not supported on this platform. Do you want to see the changelog page, including download links, in a web browser?</value>
+  </data>
+  <data name="UP_DownloadSuccessful" xml:space="preserve">
+    <value>The new version has been successfully received from the server. We will install it now!</value>
+  </data>
+  <data name="UP_WorkInProgress" xml:space="preserve">
+    <value>Checking for updates... Please wait!</value>
+  </data>
+  <data name="AHE_NewVersionAvailable" xml:space="preserve">
+    <value>A new update for {0} is available. We recommend you to upgrade as soon as possible via Help - Check for updates, or manually.</value>
+  </data>
+  <data name="AHE_ClipboardNonIPAddress" xml:space="preserve">
+    <value>Clipboard doesn't contain a valid IP-address!</value>
+  </data>
+  <data name="AHE_ClipboardNonHostname" xml:space="preserve">
+    <value>Clipboard doesn't contain a valid hostname!</value>
+  </data>
+  <data name="AHE_Exported" xml:space="preserve">
+    <value>Hosts file has been successfully exported!</value>
+  </data>
+  <data name="AHE_ExportError" xml:space="preserve">
+    <value>Warning! An error occurred while exporting to file. Maybe you don't have enough rights to do this, or someone is blocking write attempts.</value>
+  </data>
+  <data name="AHE_Imported" xml:space="preserve">
+    <value>The content has been successfully imported and added to the table!</value>
+  </data>
+  <data name="AHE_ImportFileNotFound" xml:space="preserve">
+    <value>The selected file to import was not found!</value>
+  </data>
+  <data name="AHE_ImportError" xml:space="preserve">
+    <value>An error occurred while importing the selected file!</value>
+  </data>
+  <data name="AHE_ClipboardNonComment" xml:space="preserve">
+    <value>Clipboard doesn't contain a valid comment!</value>
+  </data>
+  <data name="AHE_ClipboardFormatError" xml:space="preserve">
+    <value>Failed to paste rows from the clipboard due to a format error!</value>
+  </data>
+  <data name="AHE_IncorrectComment" xml:space="preserve">
+    <value>Incorrect comment entered!</value>
+  </data>
+  <data name="AF_Version" xml:space="preserve">
+    <value>Version: {0}</value>
+  </data>
+  <data name="UP_StartUpdateInstallerFailure" xml:space="preserve">
+    <value>An error occurred while trying to run the installer of the new version! The application has not been updated.</value>
+  </data>
+  <data name="UP_InstallUpdateError" xml:space="preserve">
+    <value>An error occurred while trying to download and install the application update!</value>
+  </data>
+  <data name="UP_RetryUpdateCheck" xml:space="preserve">
+    <value>Retrying the update check. Please wait...</value>
+  </data>
+  <data name="UP_RetryUpdateCheckQuestion" xml:space="preserve">
+    <value>Retry the update check?</value>
+  </data>
+</root>
